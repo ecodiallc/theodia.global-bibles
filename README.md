@@ -22,6 +22,7 @@
 | `japbungo` | Japanese Bungo (1953) |
 | `vie` | Vietnamese Version |
 | `hausacb` | Buɗaɗɗen Littafi Mai Tsarki (Hausa Contemporary Bible) |
+| `swhonen` | Neno: Bibilia Takatifu (Kiswahili Contemporary Version) |
 
 ## Sources
 
@@ -45,6 +46,7 @@
 - `japbungo`: Japanese Bungo (1953) — Japanese translation (Meiji gen'yaku OT 1953 / Taisho kaiyaku NT, bungo style). Public Domain (Zefania XML, SourceForge zefania-sharp; SF_2026-05-09_JPN_JAPBUNGO_1953).
 - `vie`: Vietnamese Version — Vietnamese translation. Public Domain (SourceForge zefania-sharp; Zefania XML Bible module VIE, SF_2009-01-20; Vietnamese Bible published in 1934).
 - `hausacb`: Buɗaɗɗen Littafi Mai Tsarki (Hausa Contemporary Bible) — Hausa translation. Biblica, Inc., © 2009, 2020. Licensed CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International). Source: eBible.org translation `hausa` (<https://ebible.org/hausa/>, USFX `hausa_usfx.zip`, retrieved 2026-12-29). Format conversion to Theodia `.bible` with the text unmodified; the Biblica® trademark is removed from the title as the licence requires for a derivative work. Attribution: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
+- `swhonen`: Neno: Bibilia Takatifu (Kiswahili Contemporary Version) — Swahili translation. Biblica, Inc., © 1984, 1989, 2009, 2015. Licensed CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International). Source: eBible.org translation `swhonen` (<https://ebible.org/swhonen/>, USFX `swhonen_usfx.zip`, retrieved 2026-12-30). Format conversion to Theodia `.bible` with the text unmodified; the Biblica® and ™ marks are removed from the title as the licence requires for a derivative work. Attribution: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
 
 ### Download Theodia.app
 

@@ -221,6 +221,17 @@
       "locale": "ha",
       "version": "1.0.0",
       "storageName": "HAUSATB"
+    },
+    {
+      "id": "swhonen",
+      "type": "bible",
+      "path": "Neno-Kiswahili-Contemporary-Bible.bible.zip",
+      "name": "Neno: Bibilia Takatifu",
+      "description": "Neno: Bibilia Takatifu (Kiswahili Contemporary Version) — Swahili translation. Biblica, Inc., © 1984, 1989, 2009, 2015. CC BY-SA 4.0. Source: eBible.org translation swhonen (https://ebible.org/swhonen/).",
+      "code": "NENOSW",
+      "locale": "sw",
+      "version": "1.0.0",
+      "storageName": "NENOSW"
     }
   ]
 }
