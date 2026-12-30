@@ -210,6 +210,17 @@
       "locale": "ja",
       "version": "1.0.0",
       "storageName": "JAPBUNGO"
+    },
+    {
+      "id": "hausacb",
+      "type": "bible",
+      "path": "Hausa-Contemporary-Bible.bible.zip",
+      "name": "Buɗaɗɗen Littafi Mai Tsarki",
+      "description": "Buɗaɗɗen Littafi Mai Tsarki (Hausa Contemporary Bible) — Hausa translation. Biblica, Inc., © 2009, 2020. CC BY-SA 4.0. Source: eBible.org translation hausa (https://ebible.org/hausa/).",
+      "code": "HAUSATB",
+      "locale": "ha",
+      "version": "1.0.0",
+      "storageName": "HAUSATB"
     }
   ]
 }
